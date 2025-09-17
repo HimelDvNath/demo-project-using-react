@@ -1,0 +1,39 @@
+{
+    "bottles": [
+        {
+            "id": 1,
+            "name": "AquaPure",
+            "volume_ml": 500,
+            "material": "Plastic",
+            "price_usd": 1.2
+        },
+        {
+            "id": 2,
+            "name": "EcoGlass",
+            "volume_ml": 750,
+            "material": "Glass",
+            "price_usd": 2.5
+        },
+        {
+            "id": 3,
+            "name": "SteelMate",
+            "volume_ml": 1000,
+            "material": "Stainless Steel",
+            "price_usd": 10.0
+        },
+        {
+            "id": 4,
+            "name": "MiniSpring",
+            "volume_ml": 330,
+            "material": "Plastic",
+            "price_usd": 0.8
+        },
+        {
+            "id": 5,
+            "name": "HydroMax",
+            "volume_ml": 1500,
+            "material": "Aluminum",
+            "price_usd": 12.0
+        }
+    ]
+}
